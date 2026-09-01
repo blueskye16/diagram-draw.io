@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="mFhB2rZRy-TzwY5K8Y-d">
+    <mxGraphModel dx="774" dy="463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-3" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Start" vertex="1">
+          <mxGeometry height="60" width="100" x="340" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-5" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="KOLvIjC9v4TqV3GEjvYW-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-7" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-2" parent="1" style="whiteSpace=wrap;html=1;" value="Print Berkas" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-4" parent="1" style="whiteSpace=wrap;html=1;align=left;perimeterSpacing=0;spacingLeft=5;dashed=1;dashPattern=1 1;" value="- print 2 rangkap&lt;div&gt;-&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;lokasi pekerjaan: Sinergi 1&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-11" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-6" parent="1" style="whiteSpace=wrap;html=1;" value="TTD Kodit &amp;amp; DLDS" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="KOLvIjC9v4TqV3GEjvYW-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="340" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-9" parent="1" style="whiteSpace=wrap;html=1;align=left;perimeterSpacing=0;spacingLeft=5;dashed=1;dashPattern=1 1;" value="&lt;span style=&quot;text-align: center;&quot;&gt;kalo gaada bisa minta ttd digital ke mba zahira&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-13" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-10" parent="1" style="whiteSpace=wrap;html=1;" value="TTD JLL BM Masjid" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-17" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-12" parent="1" style="whiteSpace=wrap;html=1;" value="Ke SCC tanya buat paraf Korsek" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="KOLvIjC9v4TqV3GEjvYW-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="620" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-15" parent="1" style="whiteSpace=wrap;html=1;align=left;perimeterSpacing=0;spacingLeft=5;dashed=1;dashPattern=1 1;" value="&lt;span style=&quot;text-align: center;&quot;&gt;nanti dikasih tau korsek lagi ada dimana buat paraf&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-19" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-16" parent="1" style="whiteSpace=wrap;html=1;" value="Balik ke SCC lagi buat TTD PAM" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-21" edge="1" parent="1" source="KOLvIjC9v4TqV3GEjvYW-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="KOLvIjC9v4TqV3GEjvYW-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-18" parent="1" style="whiteSpace=wrap;html=1;" value="Terahir ke &lt;u&gt;Pigeon&lt;/u&gt;&amp;nbsp;ngasih satu rangkap yg uda di TTD" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="KOLvIjC9v4TqV3GEjvYW-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="End" vertex="1">
+          <mxGeometry height="80" width="80" x="350" y="1000" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
