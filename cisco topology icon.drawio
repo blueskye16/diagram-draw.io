@@ -58,6 +58,15 @@
         <mxCell id="3WZBOB1HF8iFA313MeMb-18" parent="1" style="whiteSpace=wrap;html=1;verticalAlign=top;fillColor=none;strokeColor=default;fontColor=#232F3E;sketch=0;gradientColor=none;dashed=0;fontStyle=0;pointerEvents=1;" value="Network Load Balancer" vertex="1">
           <mxGeometry height="60" width="120" x="159.5" y="529" as="geometry" />
         </mxCell>
+        <mxCell id="3WZBOB1HF8iFA313MeMb-22" edge="1" parent="1" source="3WZBOB1HF8iFA313MeMb-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3WZBOB1HF8iFA313MeMb-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3WZBOB1HF8iFA313MeMb-20" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=-180;" value="" vertex="1">
+          <mxGeometry height="100" width="50" x="300" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="3WZBOB1HF8iFA313MeMb-21" parent="1" style="whiteSpace=wrap;html=1;align=left;strokeWidth=2;pointerEvents=1;spacingLeft=2;" value="load balancer &amp;amp; network load balancer itu *beda*" vertex="1">
+          <mxGeometry height="73" width="120" x="360" y="473.5" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
